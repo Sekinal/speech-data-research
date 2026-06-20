@@ -1,0 +1,21 @@
+metric	value	source
+hf_dataset	nilc-nlp/CORAA-MUPE-ASR	HF API
+hf_repo_public	true	HF API
+hf_last_modified	2025-07-17T19:59:04Z	HF API
+hf_download_size_bytes	41830719092	HF API / size API
+hf_dataset_size_bytes	42180631110.532	HF API cardData
+hf_total_rows	317743	HF size API
+hf_total_columns	19	HF size API / README
+train_rows	276881	HF size API
+validation_rows	9894	HF size API
+test_rows	30968	HF size API
+train_parquet_shards	74	HF API siblings
+validation_parquet_shards	3	HF API siblings
+test_parquet_shards	8	HF API siblings
+paper_interviews	289	COLING 2025 paper / README
+paper_hours	365	COLING 2025 paper / README
+metadata_duration_column	true	HF README
+metadata_audio_sampling_rate	16000	HF README
+metadata_fields	audio_id; audio_name; file_path; speaker_type; speaker_code; speaker_gender; education; birth_state; birth_country; age; recording_year; audio_quality; start_time; end_time; duration; normalized_text; original_text; audio; racial_category	HF README
+transcription_process	WhisperX large-v2 automatic transcripts revised by ten students; diarization labels evaluated with two trained students	TaRSila CORAA Versions page
+license_note	HF API/card does not expose a license tag; paper and README say publicly available; TaRSila page does not clearly attach a license to Version 4 MuPe, so verify before legal packaging.	HF API / README / TaRSila

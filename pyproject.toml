@@ -1,0 +1,18 @@
+[project]
+name = "neblinia-speech-data-research"
+version = "0.1.0"
+description = "Mexican/Latin-American speech-data landscape, license audit, and acquisition tooling"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # data acquisition / materialization
+    "datasets<3",
+    "soundfile",
+    "librosa",
+    "huggingface-hub",
+    # MDC scraper
+    "playwright",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,6 @@
+code	language	official_train_hours	official_zip_size	archive_url	sample_url	use_note
+es	Spanish	39	3.7G	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/es.zip	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/samples/es.wav	LID/SSL/routing only; no ASR transcripts
+pt	Portuguese	64	6.1G	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/pt.zip	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/samples/pt.wav	LID/SSL/routing only; no ASR transcripts
+gn	Guarani	2	250M	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/gn.zip	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/samples/gn.wav	LID/SSL/routing only; no ASR transcripts
+ht	Haitian	96	9.2G	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/ht.zip	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/samples/ht.wav	LID/SSL/routing only; no ASR transcripts
+TOTAL	Latin America-relevant subset	201	19.25G	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/zip_urls.txt	https://cs.taltech.ee/staff/tanel.alumae/data/voxlingua107/dev.zip	Official page also reports 6,628h total train, 107 languages, and a manually verified 1,609-segment dev set across 33 languages.

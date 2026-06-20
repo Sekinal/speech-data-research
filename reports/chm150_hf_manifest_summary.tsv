@@ -1,0 +1,18 @@
+metric	value	source
+hf_dataset	carlosdanielhernandezmena/chm150_asr	HF API
+hf_config	chm150_asr	HF API / dataset card
+license	cc-by-sa-4.0	HF card
+split	train	HF card
+rows	2663	HF size/statistics API
+speakers	150	HF statistics API
+speaker_balance	75 male speakers; 75 female speakers	HF README
+clip_gender_counts	female 1464; male 1199	HF statistics API
+audio_sampling_rate	16000	HF README
+duration_mean_seconds	2.2135	HF statistics API duration column
+duration_min_seconds	0.952	HF statistics API duration column
+duration_max_seconds	9.741	HF statistics API duration column
+derived_total_hours	1.637375	HF statistics API row count times duration mean
+download_size_bytes	110058240	HF size API
+dataset_size_bytes	106136396.519	HF API cardData
+source_ldc	LDC2016S04	HF README
+source_domain	Central Mexico spontaneous microphone speech; quiet-office/noisy-environment prompted image/question responses	HF README

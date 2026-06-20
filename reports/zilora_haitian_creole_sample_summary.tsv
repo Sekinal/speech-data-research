@@ -1,0 +1,14 @@
+metric	value
+published_rows	30
+published_audio_files	30
+speakers	1
+speaker_id	sp_001
+hf_audio_min_seconds	4.12735
+hf_audio_max_seconds	9.03837
+hf_audio_mean_seconds	5.93676
+derived_total_hours_from_mean	0.049473
+dialects	Potoprens 20; Okap 10
+code_switch	fr 4; en 3; none 23
+domains	10 domains, 3 clips each
+license	mit
+stage	S5 contact/provenance seed; not a countable training corpus yet

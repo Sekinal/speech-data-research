@@ -1,0 +1,25 @@
+metric	value	source
+hf_repo_public	true	HF API
+hf_last_modified	2026-06-09T12:54:10Z	HF API
+hf_split	train	HF API / dataset card
+hf_rows	7111196	HF API / size API
+hf_columns	audio; path; sentence; accent	HF README
+hf_parquet_shards	1764	HF API siblings
+hf_download_size_bytes	1212594582487	HF dataset card
+hf_dataset_size_bytes	1763288239384	HF dataset card
+project_full_hours	8972+	project page / paper
+project_pt_br_hours	8130	project page / paper
+project_pt_pt_hours	842	project page / paper
+project_clean_speech_hours	2800	project page / paper
+project_episodes	16806	paper
+project_shows	2094	paper
+project_speakers	13368	paper
+project_male_hours	6368.34	paper
+project_female_hours	2604.37	paper
+project_segment_duration_mean_seconds	9.30	paper
+project_segment_duration_std_seconds	5.49	paper
+hf_statistics_partial_examples	28224	HF statistics API
+hf_statistics_partial_audio_mean_seconds	10.1183	HF statistics API
+hf_statistics_partial_pt_br_rows	25875	HF statistics API
+hf_statistics_partial_pt_pt_rows	2349	HF statistics API
+known_inconsistency	HF 7111196 rows times paper/card 9.30s mean implies about 18374h, while paper/card state 8972h; use paper/project hours until exact full-shard duration scan is run.	cross-source check

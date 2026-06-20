@@ -1,0 +1,13 @@
+source	metric	value	hours_decimal	license_or_terms	note	url
+ACL Anthology page	anthology_id	2024.propor-2.22		ACL Anthology post-2016 materials CC BY 4.0; corpus/audio terms not specified on paper page	Correct ACL item for the Roda Viva boundaries paper, replacing the stale earlier link.	https://aclanthology.org/2024.propor-2.22/
+Roda Viva boundaries paper	initial_text_documents	713			All Memoria Roda Viva portal interviews in initial text corpus.	https://aclanthology.org/2024.propor-2.22.pdf
+Roda Viva boundaries paper	V0.1_sentences	556671			V0.1 text corpus also reports 9,432,547 tokens and 2,606,013 types.	https://aclanthology.org/2024.propor-2.22.pdf
+Roda Viva boundaries paper	V0.2_sentences	542716			V0.2 removes bracketed transcriber interventions; paper reports 8,996,276 tokens and 2,420,553 types.	https://aclanthology.org/2024.propor-2.22.pdf
+Roda Viva boundaries paper	interviews_with_video	364			Paper says videos were identified through the YouTube channel and the show's website.	https://aclanthology.org/2024.propor-2.22.pdf
+Roda Viva boundaries paper	interviews_without_video	349			Text/transcript-only unless other video sources are found.	https://aclanthology.org/2024.propor-2.22.pdf
+Roda Viva boundaries paper	video_language_pt_br_interviews	308			PT-BR-only subset from the available-video interviews.	https://aclanthology.org/2024.propor-2.22.pdf
+Roda Viva boundaries paper	video_language_mixed_or_other_interviews	53			Paper table lists PT-BR/English 22, PT-BR/Spanish 16, PT-BR/PT-EU 8, PT-BR/French 6, PT-BR/Italian 1; totals 361, not 364, so three video interviews remain unaccounted in the extracted table.	https://aclanthology.org/2024.propor-2.22.pdf
+Roda Viva boundaries paper	all_available_video_duration	522h 06min 46s	522.112778		All-language available-video duration from Table 4.	https://aclanthology.org/2024.propor-2.22.pdf
+Roda Viva boundaries paper	pt_br_available_video_duration	446h 18min 49s	446.313611		Table 4 exact value; nearby prose says 466 hours, so use the exact table value until resolved.	https://aclanthology.org/2024.propor-2.22.pdf
+Roda Viva boundaries paper	current_audio_status	text_only_currently_available			Paper says only the textual dataset is currently available and future versions will include audio/videos corresponding to each interview.	https://aclanthology.org/2024.propor-2.22.pdf
+Memoria Roda Viva portal	portal_encoding	ISO-8859-1			Portal page is public and serves ISO-8859-1 HTML; terms still need audit.	https://rodaviva.fapesp.br/

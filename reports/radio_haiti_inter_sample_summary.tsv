@@ -1,0 +1,5 @@
+split	csv_files	json_files	utterance_rows	segment_span_hours	official_raw_duration	official_vad_duration	official_overlap_duration
+train	188	188	38927	41.639476	49h20m	40h54m	0h05m44s
+val	10	10	2912	3.404919	4h06m	3h24m	0h00m18s
+test	21	21	5346	4.935287	5h59m	4h56m	0h01m09s
+total	219	219	47185	49.979683	59h27m	49h15m	0h07m12s

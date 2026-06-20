@@ -1,0 +1,3 @@
+repo	file	size_bytes	hf_dataset_rows	hf_dataset_viewer	status	reason
+QomSSLab/multi_speaker_dataset	multi_speaker_dataset.zip	11013078146	0	unsupported/provides no configs	false_positive_name_collision	HF repo has no README/card metadata, no language tag, no dataset-server rows, and external search only points to the QomSSLab HF organization rather than Toba Qom language evidence.
+QomSSLab/multi_speaker_dataset_VCTK_format	vctk_like_dataset.zip	6214941642	0	unsupported/provides no configs	false_positive_name_collision	HF repo has no README/card metadata, no language tag, no dataset-server rows, and external search only points to the QomSSLab HF organization rather than Toba Qom language evidence.

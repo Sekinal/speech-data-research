@@ -1,0 +1,14 @@
+language	split	rows	valid_true	valid_false	unique_keywords	unique_speakers	gender_counts	card_hours	card_size	source
+es	train	944513	944513	0	24878	11988	FEMALE:219670;MALE:544898;NAN:175033;OTHER:4912	349	4.9G	HF split metadata CSV from data/splits/es/splits.tar.gz
+es	dev	131850	131850	0	24747	8961	FEMALE:28670;MALE:42584;NAN:59685;OTHER:911	349	4.9G	HF split metadata CSV from data/splits/es/splits.tar.gz
+es	test	131846	131846	0	24838	8900	FEMALE:30491;MALE:44256;NAN:56215;OTHER:884	349	4.9G	HF split metadata CSV from data/splits/es/splits.tar.gz
+es	total	1208209	1208209	0	24878	12461	FEMALE:278831;MALE:631738;NAN:290933;OTHER:6707	349	4.9G	Union across train/dev/test metadata
+pt	train	154921	154921	0	5654	637	FEMALE:3248;MALE:141751;NAN:6168;OTHER:3754	58	0.7G	HF split metadata CSV from data/splits/pt/splits.tar.gz
+pt	dev	22583	22583	0	5622	687	FEMALE:1444;MALE:15589;NAN:5042;OTHER:508	58	0.7G	HF split metadata CSV from data/splits/pt/splits.tar.gz
+pt	test	22482	22482	0	5644	688	FEMALE:1879;MALE:14252;NAN:5886;OTHER:465	58	0.7G	HF split metadata CSV from data/splits/pt/splits.tar.gz
+pt	total	199986	199986	0	5654	716	FEMALE:6571;MALE:171592;NAN:17096;OTHER:4727	58	0.7G	Union across train/dev/test metadata
+gn	train	209	209	0	23	17	FEMALE:2;MALE:144;NAN:63	1.3	0.7M	HF split metadata CSV from data/splits/gn/splits.tar.gz
+gn	dev	35	35	0	18	19	FEMALE:8;MALE:6;NAN:21	1.3	0.7M	HF split metadata CSV from data/splits/gn/splits.tar.gz
+gn	test	41	41	0	21	14	FEMALE:7;MALE:9;NAN:25	1.3	0.7M	HF split metadata CSV from data/splits/gn/splits.tar.gz
+gn	total	285	285	0	23	29	FEMALE:17;MALE:159;NAN:109	1.3	0.7M	Union across train/dev/test metadata
+subset	total	1408480	1408480	0	30555	13206	FEMALE:285419;MALE:803489;NAN:308138;OTHER:11434	408.3	5.6007G	Sum of es, pt, and gn card hours; rows are exact metadata counts

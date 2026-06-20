@@ -1,0 +1,33 @@
+split	spk_id	source	rows	note
+train	spk_001	YouTube / Filosofia Maya	392	official corpus publishes train only; this is a proposed speaker-heldout split
+train	spk_002	YouTube / Lengua y Cultura Maya Yucateca	155	proposed speaker-heldout split
+train	spk_003	YouTube / Lengua y Cultura Maya Yucateca	28	proposed speaker-heldout split
+train	spk_004	YouTube / Lengua y Cultura Maya Yucateca	28	proposed speaker-heldout split
+train	spk_005	YouTube / Lengua Maya Yucateco con Maestro Pat	15	proposed speaker-heldout split
+train	spk_006	YouTube / Filosofia Maya	334	proposed speaker-heldout split
+train	spk_007	YouTube / YazzNovelo	28	proposed speaker-heldout split
+train	spk_008	YouTube / Filosofia Maya	29	proposed speaker-heldout split
+dev	spk_009	YouTube / Filosofia Maya jkalin	96	held out for source-diverse dev
+test	spk_010	YouTube / Filosofia Maya jsaan	59	held out for source-diverse test
+train	spk_011	YouTube / Filosofia Maya xtiila	28	proposed speaker-heldout split
+train	spk_012	YouTube / Filosofia Maya xsees	5	proposed speaker-heldout split
+train	spk_013	YouTube / Filosofia Maya jmiilo	11	proposed speaker-heldout split
+train	spk_014	Local recordings	20	proposed speaker-heldout split
+test	spk_015	Local recordings	20	held out for source-diverse test
+dev	spk_016	Local recordings	20	held out for source-diverse dev
+train	spk_017	Local recordings	20	proposed speaker-heldout split
+train	spk_018	Local recordings	20	proposed speaker-heldout split
+train	spk_019	Narraciones Mayas de Campeche / Anatolio Pech	39	proposed speaker-heldout split
+train	spk_020	Narraciones Mayas de Campeche / Liboria May	38	proposed speaker-heldout split
+train	spk_021	Narraciones Mayas de Campeche / Eligio Uicab	97	proposed speaker-heldout split
+train	spk_022	Narraciones Mayas de Campeche / Alfonso Tamay	66	proposed speaker-heldout split
+train	spk_023	Narraciones Mayas de Campeche / Felipe May	81	proposed speaker-heldout split
+train	spk_024	Narraciones Mayas de Campeche / Gricelda Pech	43	proposed speaker-heldout split
+train	spk_025	Narraciones Mayas de Campeche / Teodoro May	123	proposed speaker-heldout split
+train	spk_026	Narraciones Mayas de Campeche / Adolfo Chuc	64	proposed speaker-heldout split
+train	spk_027	Narraciones Mayas de Campeche / Jesus Euan	60	proposed speaker-heldout split
+train	spk_028	Narraciones Mayas de Campeche / Hector May	31	proposed speaker-heldout split
+train	spk_029	Narraciones Mayas de Campeche / Lourdes y Marcela Ucam	56	proposed speaker-heldout split
+dev	spk_030	Narraciones Mayas de Campeche / Venustiano Puc	140	held out for source-diverse dev
+train	spk_031	Narraciones Mayas de Campeche / Micaela Ek	162	proposed speaker-heldout split
+test	spk_032	Narraciones Mayas de Campeche / Mario Chan	227	held out for source-diverse test

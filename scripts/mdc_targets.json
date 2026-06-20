@@ -1,0 +1,16 @@
+{
+  "_comment": "Mexican Indigenous CC0-1.0 Common Voice Scripted Speech 26.0 locales on Mozilla Data Collective. Slugs harvested 2026-06-17.",
+  "locales": [
+    {"iso": "ncx", "name": "Central Puebla Nahuatl",        "slug": "cmqigozaz00hnnr07hco50r36"},
+    {"iso": "nlv", "name": "Orizaba Nahuatl",               "slug": "cmqigourq00jdnq07m5oqpktn"},
+    {"iso": "nhi", "name": "Western Sierra Puebla Nahuatl",  "slug": "cmqie92dy00ejnq07lilc42vn"},
+    {"iso": "mau", "name": "Huautla Mazatec",               "slug": "cmqi6gj5v00dwmf07mu79ql0u"},
+    {"iso": "tar", "name": "Central Tarahumara",            "slug": "cmqi6fh1k00euo507h2fu7lf5"},
+    {"iso": "cut", "name": "Teutila Cuicatec",              "slug": "cmqi90yhv001dnq07wrimezbl"},
+    {"iso": "cux", "name": "Tepeuxila Cuicatec",            "slug": "cmqi6qnzx00gio507tpz1lapx"},
+    {"iso": "pua", "name": "Western Highland Purepecha",     "slug": "cmqi8u2sf000bnq07cko7fxmv"},
+    {"iso": "sei", "name": "Seri",                          "slug": "cmqi91rc9001lnq07mosxa8re"},
+    {"iso": "yaq", "name": "Yaqui",                         "slug": "cmqigomx300ixnq070wlu5nov"},
+    {"iso": "zoc", "name": "Copainala Zoque",               "slug": "cmqi967xo001nnr07jhrfm19u"}
+  ]
+}
